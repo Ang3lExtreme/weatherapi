@@ -1,0 +1,17 @@
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Application.deps.json
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Application.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Application.pdb
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Core.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Infrastructure.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Core.pdb
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/bin/Debug/net8.0/WeatherAPI.Infrastructure.pdb
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.csproj.AssemblyReference.cache
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.AssemblyInfoInputs.cache
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.AssemblyInfo.cs
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.csproj.CoreCompileInputs.cache
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherA.9602C2C9.Up2Date
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/refint/WeatherAPI.Application.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/WeatherAPI.Application.pdb
+/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/Debug/net8.0/ref/WeatherAPI.Application.dll

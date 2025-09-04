@@ -1,0 +1,116 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "WeatherAPI.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/WeatherAPI.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WeatherAPI.Core.dll": {}
+        }
+      },
+      "WeatherAPI.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "WeatherAPI.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/WeatherAPI.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/WeatherAPI.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WeatherAPI.Core/1.0.0": {
+      "type": "project",
+      "path": "../../WeatherAPI.Core/WeatherAPI.Core/WeatherAPI.Core.csproj",
+      "msbuildProject": "../../WeatherAPI.Core/WeatherAPI.Core/WeatherAPI.Core.csproj"
+    },
+    "WeatherAPI.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../../WeatherAPI.Infrastructure/WeatherAPI.Infrastructure/WeatherAPI.Infrastructure.csproj",
+      "msbuildProject": "../../WeatherAPI.Infrastructure/WeatherAPI.Infrastructure/WeatherAPI.Infrastructure.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "WeatherAPI.Core >= 1.0.0",
+      "WeatherAPI.Infrastructure >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/ubuntu/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/WeatherAPI.Application.csproj",
+      "projectName": "WeatherAPI.Application",
+      "projectPath": "/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/WeatherAPI.Application.csproj",
+      "packagesPath": "/home/ubuntu/.nuget/packages/",
+      "outputPath": "/home/ubuntu/WeatherAPI/WeatherAPI.Application/WeatherAPI.Application/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/ubuntu/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/WeatherAPI.Core.csproj": {
+              "projectPath": "/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/WeatherAPI.Core.csproj"
+            },
+            "/home/ubuntu/WeatherAPI/WeatherAPI.Infrastructure/WeatherAPI.Infrastructure/WeatherAPI.Infrastructure.csproj": {
+              "projectPath": "/home/ubuntu/WeatherAPI/WeatherAPI.Infrastructure/WeatherAPI.Infrastructure/WeatherAPI.Infrastructure.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/8.0.413/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

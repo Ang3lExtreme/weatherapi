@@ -1,0 +1,54 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WeatherAPI.Core", "WeatherAPI.Core", "{985C91C1-ABFF-4E82-9597-79E62B77A14D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherAPI.Core", "WeatherAPI.Core\WeatherAPI.Core\WeatherAPI.Core.csproj", "{8EDBAE31-BC98-4B56-B33C-56D5419FA477}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WeatherAPI.Infrastructure", "WeatherAPI.Infrastructure", "{A0F13812-B062-44F5-A457-508ABE058103}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherAPI.Infrastructure", "WeatherAPI.Infrastructure\WeatherAPI.Infrastructure\WeatherAPI.Infrastructure.csproj", "{D649DC55-4916-4D57-8F54-DA37D910AC8A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WeatherAPI.Application", "WeatherAPI.Application", "{51B7A86F-1AE1-444D-8977-60CD8C9403BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherAPI.Application", "WeatherAPI.Application\WeatherAPI.Application\WeatherAPI.Application.csproj", "{3ABF87D0-A891-424D-B5E4-664ABCD0521F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WeatherAPI.WebAPI", "WeatherAPI.WebAPI", "{7B93797C-6A9D-417B-A9B1-3915D01EE43F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherAPI.WebAPI", "WeatherAPI.WebAPI\WeatherAPI.WebAPI\WeatherAPI.WebAPI.csproj", "{187BEEC0-728D-4C52-956B-73F55B909F5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8EDBAE31-BC98-4B56-B33C-56D5419FA477}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EDBAE31-BC98-4B56-B33C-56D5419FA477}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EDBAE31-BC98-4B56-B33C-56D5419FA477}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EDBAE31-BC98-4B56-B33C-56D5419FA477}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D649DC55-4916-4D57-8F54-DA37D910AC8A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D649DC55-4916-4D57-8F54-DA37D910AC8A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D649DC55-4916-4D57-8F54-DA37D910AC8A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D649DC55-4916-4D57-8F54-DA37D910AC8A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3ABF87D0-A891-424D-B5E4-664ABCD0521F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3ABF87D0-A891-424D-B5E4-664ABCD0521F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3ABF87D0-A891-424D-B5E4-664ABCD0521F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3ABF87D0-A891-424D-B5E4-664ABCD0521F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{187BEEC0-728D-4C52-956B-73F55B909F5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{187BEEC0-728D-4C52-956B-73F55B909F5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{187BEEC0-728D-4C52-956B-73F55B909F5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{187BEEC0-728D-4C52-956B-73F55B909F5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8EDBAE31-BC98-4B56-B33C-56D5419FA477} = {985C91C1-ABFF-4E82-9597-79E62B77A14D}
+		{D649DC55-4916-4D57-8F54-DA37D910AC8A} = {A0F13812-B062-44F5-A457-508ABE058103}
+		{3ABF87D0-A891-424D-B5E4-664ABCD0521F} = {51B7A86F-1AE1-444D-8977-60CD8C9403BF}
+		{187BEEC0-728D-4C52-956B-73F55B909F5B} = {7B93797C-6A9D-417B-A9B1-3915D01EE43F}
+	EndGlobalSection
+EndGlobal

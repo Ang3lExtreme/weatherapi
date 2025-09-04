@@ -1,0 +1,11 @@
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/bin/Debug/net8.0/WeatherAPI.Core.deps.json
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/bin/Debug/net8.0/WeatherAPI.Core.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/bin/Debug/net8.0/WeatherAPI.Core.pdb
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/WeatherAPI.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/WeatherAPI.Core.AssemblyInfoInputs.cache
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/WeatherAPI.Core.AssemblyInfo.cs
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/WeatherAPI.Core.csproj.CoreCompileInputs.cache
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/WeatherAPI.Core.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/refint/WeatherAPI.Core.dll
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/WeatherAPI.Core.pdb
+/home/ubuntu/WeatherAPI/WeatherAPI.Core/WeatherAPI.Core/obj/Debug/net8.0/ref/WeatherAPI.Core.dll

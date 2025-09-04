@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "hdoVz8yV3vaZKtIglyMKuBAjw2cwXr1ds92tUy8ZaiE=",
+  "Source": "WeatherAPI.WebAPI",
+  "BasePath": "_content/WeatherAPI.WebAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
